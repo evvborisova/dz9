@@ -1,0 +1,15 @@
+C:\Users\evbor\source\repos\dz9\dz9\bin\Debug\net10.0\dz9.exe
+C:\Users\evbor\source\repos\dz9\dz9\bin\Debug\net10.0\dz9.deps.json
+C:\Users\evbor\source\repos\dz9\dz9\bin\Debug\net10.0\dz9.runtimeconfig.json
+C:\Users\evbor\source\repos\dz9\dz9\bin\Debug\net10.0\dz9.dll
+C:\Users\evbor\source\repos\dz9\dz9\bin\Debug\net10.0\dz9.pdb
+C:\Users\evbor\source\repos\dz9\dz9\obj\Debug\net10.0\dz9.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\evbor\source\repos\dz9\dz9\obj\Debug\net10.0\dz9.AssemblyInfoInputs.cache
+C:\Users\evbor\source\repos\dz9\dz9\obj\Debug\net10.0\dz9.AssemblyInfo.cs
+C:\Users\evbor\source\repos\dz9\dz9\obj\Debug\net10.0\dz9.csproj.CoreCompileInputs.cache
+C:\Users\evbor\source\repos\dz9\dz9\obj\Debug\net10.0\dz9.dll
+C:\Users\evbor\source\repos\dz9\dz9\obj\Debug\net10.0\refint\dz9.dll
+C:\Users\evbor\source\repos\dz9\dz9\obj\Debug\net10.0\dz9.pdb
+C:\Users\evbor\source\repos\dz9\dz9\obj\Debug\net10.0\dz9.genruntimeconfig.cache
+C:\Users\evbor\source\repos\dz9\dz9\obj\Debug\net10.0\ref\dz9.dll
+C:\Users\evbor\source\repos\dz9\dz9\obj\Debug\net10.0\dz9.csproj.Up2Date

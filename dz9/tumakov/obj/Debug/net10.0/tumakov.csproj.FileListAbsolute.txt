@@ -1,0 +1,15 @@
+C:\Users\evbor\source\repos\dz9\tumakov\bin\Debug\net10.0\tumakov.exe
+C:\Users\evbor\source\repos\dz9\tumakov\bin\Debug\net10.0\tumakov.deps.json
+C:\Users\evbor\source\repos\dz9\tumakov\bin\Debug\net10.0\tumakov.runtimeconfig.json
+C:\Users\evbor\source\repos\dz9\tumakov\bin\Debug\net10.0\tumakov.dll
+C:\Users\evbor\source\repos\dz9\tumakov\bin\Debug\net10.0\tumakov.pdb
+C:\Users\evbor\source\repos\dz9\tumakov\obj\Debug\net10.0\tumakov.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\evbor\source\repos\dz9\tumakov\obj\Debug\net10.0\tumakov.AssemblyInfoInputs.cache
+C:\Users\evbor\source\repos\dz9\tumakov\obj\Debug\net10.0\tumakov.AssemblyInfo.cs
+C:\Users\evbor\source\repos\dz9\tumakov\obj\Debug\net10.0\tumakov.csproj.CoreCompileInputs.cache
+C:\Users\evbor\source\repos\dz9\tumakov\obj\Debug\net10.0\tumakov.dll
+C:\Users\evbor\source\repos\dz9\tumakov\obj\Debug\net10.0\refint\tumakov.dll
+C:\Users\evbor\source\repos\dz9\tumakov\obj\Debug\net10.0\tumakov.pdb
+C:\Users\evbor\source\repos\dz9\tumakov\obj\Debug\net10.0\tumakov.genruntimeconfig.cache
+C:\Users\evbor\source\repos\dz9\tumakov\obj\Debug\net10.0\ref\tumakov.dll
+C:\Users\evbor\source\repos\dz9\tumakov\obj\Debug\net10.0\tumakov.csproj.Up2Date
